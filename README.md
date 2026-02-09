@@ -23,6 +23,12 @@ API backend para o portfólio pessoal de Gabriel Morais, construída com FastAPI
 
 1. Clone o repositório:
 
-```bash
-git clone https://github.com/seu-usuario/portfolio-api.git
-cd portfolio-api
+  ```bash
+  git clone https://github.com/seu-usuario/portfolio-api.git
+  cd portfolio-api
+
+1. Clone o repositório:
+
+  ```bash
+  git clone https://github.com/seu-usuario/portfolio-api.git
+  cd portfolio-api
