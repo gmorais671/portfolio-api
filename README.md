@@ -34,8 +34,8 @@ Backend API for Gabriel Morais' personal portfolio, built with FastAPI, SQLAlche
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/your-repo-name.git
-   cd your-repo-name
+   git clone https://github.com/gmorais671/portfolio-api.git
+   cd portfolio-api
 
 2. **Create and activate a virtual environment:**
    ```bash
